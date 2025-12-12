@@ -1,0 +1,22 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "AntiPlagiarism\\AntiPlagiarism.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "..\\AntiPlagiarism.Analysis.Api\\AntiPlagiarism.Analysis.Api\\AntiPlagiarism.Analysis.Api.csproj",
+        "Action": "Start",
+        "DebugTarget": "http"
+      },
+      {
+        "Path": "..\\AntiPlagiarism.Gateway.Api\\AntiPlagiarism.Gateway.Api\\AntiPlagiarism.Gateway.Api.csproj",
+        "Action": "Start",
+        "DebugTarget": "http"
+      }
+    ]
+  }
+]
